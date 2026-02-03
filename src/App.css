@@ -1,38 +1,93 @@
-.App {
-  text-align: center;
-}
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
+.app {
   min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
 }
 
-.App-link {
-  color: #61dafb;
+.app-header,
+.app-main {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 16px;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.brand-link {
+  font-size: 22px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.page-header h1 {
+  margin: 0 0 12px;
+  font-size: 22px;
+}
+
+.posts-grid,
+.comments-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 12px;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 12px;
+}
+
+.post-title {
+  margin: 0 0 10px;
+  font-size: 16px;
+}
+
+.post-body {
+  margin: 0 0 12px;
+  line-height: 1.4;
+}
+
+.link-button {
+  display: inline-block;
+  padding: 6px 10px;
+  border: 1px solid #333;
+  background: #fff;
+  border-radius: 4px;
+  text-decoration: none;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.back-link {
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.status {
+  padding: 8px 10px;
+  background: #eee;
+  border-radius: 4px;
+}
+
+.status-error {
+  background: #ffe6e6;
+}
+
+.comment-card {
+  background: #fafafa;
+  border: 1px solid #e6e6e6;
+  border-radius: 4px;
+  padding: 8px;
+}
+
+.comment-name {
+  margin: 0 0 4px;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.comment-email {
+  margin: 0 0 6px;
+  font-size: 12px;
+  color: #555;
 }

@@ -1,25 +1,37 @@
-import logo from './logo.svg';
-import './App.css';
+import { Link, Navigate, Route, Routes } from 'react-router-dom'
+import './App.css'
+import PostsList from './pages/PostsList'
+import PostDetail from './pages/PostDetail'
+
+function NotFound() {
+  return (
+    <div className="card">
+      <h2>Страница не найдена</h2>
+      <p>
+        Вернитесь к <Link to="/posts">списку постов</Link>.
+      </p>
+    </div>
+  )
+}
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
+    <div className="app">
+      <header className="app-header">
+        <Link to="/posts" className="brand-link">
+          Nurs Blog
+        </Link>
       </header>
+      <main className="app-main">
+        <Routes>
+          <Route path="/" element={<Navigate to="/posts" replace />} />
+          <Route path="/posts" element={<PostsList />} />
+          <Route path="/posts/:id" element={<PostDetail />} />
+          <Route path="*" element={<NotFound />} />
+        </Routes>
+      </main>
     </div>
-  );
+  )
 }
 
-export default App;
+export default App
